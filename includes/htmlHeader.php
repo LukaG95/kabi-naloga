@@ -19,6 +19,7 @@ function renderHTMLHeader(string $title = 'Moja stran'): void {
 
       nav.classList.toggle("open");
       burger.classList.toggle("open");
+      document.body.classList.toggle('menu-open');
     }
   </script>
   <body>

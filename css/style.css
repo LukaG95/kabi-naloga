@@ -24,6 +24,10 @@ body {
   background-size: 10px 10px;
 }
 
+body.menu-open {
+  overflow: hidden;
+}
+
 header{
   margin-bottom: 30px;
 }
