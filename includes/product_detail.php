@@ -11,7 +11,7 @@ function renderProductDetail($product) {
           <p><?= $description ?></p>
         <?php endforeach; ?>
       </div>
-      <a class="product-button" href="/products.php">< NAZAJ NA SEZNAM</a>
+      <a class="product-button" href="/products">< NAZAJ NA SEZNAM</a>
     </div>
   </main>
   <?php

@@ -13,7 +13,7 @@ function renderProductCard($product) {
         <?php endforeach; ?>
       </div>
 
-      <a class="product-button" href="product.php?id=<?= $product['id'] ?>">+ VEČ O IZDELKU</a>
+      <a class="product-button" href="product/<?= $product['id'] ?>">+ VEČ O IZDELKU</a>
     </section>
   </article>
   <?php

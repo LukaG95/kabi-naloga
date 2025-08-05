@@ -2,7 +2,9 @@
 function renderHeader(){
   ?>
   <header>
-    <img src="images/logo.png" />
+    <a href="/">
+      <img src="/images/logo.png" alt="Logo" />
+    </a>
 
     <!-- Desktop Nav -->
     <nav class="main-nav">
@@ -16,7 +18,7 @@ function renderHeader(){
         <li><a href="/"><span class="nav-inner">O nas</span></a></li>
         <li><a href="/"><span class="nav-inner">Kontakt</span></a></li>
         <li><a href="/"><span class="nav-inner">Pišite nam</span></a></li>
-        <li class="active"><a href="/products.php"><span class="nav-inner">IZDELKI</span></a></li>
+        <li class="active"><a href="/products"><span class="nav-inner">IZDELKI</span></a></li>
       </ul>
 
     </nav>
@@ -28,7 +30,7 @@ function renderHeader(){
         <li><a href="/">O nas</a></li>
         <li><a href="/">Kontakt</a></li>
         <li><a href="/">Pišite nam</a></li>
-        <li><a href="/products.php">IZDELKI</a></li>
+        <li><a href="/products">IZDELKI</a></li>
       </ul>
     </div>
   </header>

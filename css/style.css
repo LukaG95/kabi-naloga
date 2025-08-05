@@ -30,6 +30,7 @@ header{
 
 header img{
   margin-bottom: 15px;
+  cursor: pointer;
 }
 
 .main-nav {
